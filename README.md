@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./smoking.gif" width="1165" height="613" alt="">
+  <img src="./smoking.gif" width="100%" alt="">
 </p>
