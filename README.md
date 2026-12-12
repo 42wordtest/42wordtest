@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+<p align="center">
+  <img src="./smoking.gif" width="320" alt="Animated illustration of a figure surrounded by smoke">
+</p>
+
 <!--
 **42wordtest/42wordtest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
